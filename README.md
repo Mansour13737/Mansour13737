@@ -1,11 +1,46 @@
-## Hi, I'm Mansour 👋
+# Hi, I'm [Your Name] 👋
 
-I'm focused on backend development with Python and Django. I enjoy building practical web applications and turning ideas into working software.
+### Frontend Developer | React | Next.js | TypeScript
 
-My background in frontend development and an MBA in Commerce helps me understand both the technical side of software and the business needs behind it.
+I'm a frontend developer focused on building modern, responsive, and user-friendly web applications using React, Next.js, and TypeScript.
 
-- 🔭 **Currently working on:** Python and Django projects
-- 🌱 **Currently learning:** Django REST Framework, PostgreSQL, and backend best practices
-- 🛠️ **Tech stack:** Python, Django, SQL, Git, JavaScript, React
-- 🤝 **Open to collaborating on:** Python/Django projects and useful web applications
+I enjoy solving problems through code, building practical applications, and continuously improving my software development skills.
 
+With an academic background in Industrial Management and Business Administration, and professional experience in IT operations and project coordination, I bring a combination of technical curiosity, analytical thinking, and business understanding to software development.
+
+### 🚀 Technologies & Tools
+
+**Frontend Development**
+- HTML5
+- CSS3
+- JavaScript
+- TypeScript
+- React
+- Next.js
+
+**Styling & UI**
+- Tailwind CSS
+- Responsive Web Design
+
+**Development Tools**
+- Git
+- GitHub
+- VS Code
+
+### 🎯 Interests
+
+- Frontend Engineering
+- Web Application Development
+- UI/UX and User-Centered Design
+- Business-Oriented Software Solutions
+- Process Automation
+
+### 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/mansour-nosrati-409978391
+
+- Email: mansournosrati69@gmail.com
+
+---
+
+*Always learning, building, and improving.*
